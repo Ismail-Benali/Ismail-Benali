@@ -1,14 +1,14 @@
 # Ismail Benali
 
 <p align="center">
-  <strong>Independent Developer · Systems Programming · Cybersecurity</strong>
+  <strong>Electrical Engineering Student · Systems Developer · Cybersecurity Enthusiast</strong>
 </p>
 
 I build and study software systems, with a focus on systems programming, network security, and practical open-source tools. I am interested in understanding how software works beneath the surface and turning that understanding into documented, testable projects.
 
 ## Education
 
-- **Electrical Engineering student — OESA**
+- **Génie Électrique — Option Électromécanique des Systèmes Automatisés**
 
 ## Areas of Interest
 
