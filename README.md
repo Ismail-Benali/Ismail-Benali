@@ -8,7 +8,7 @@ I build and study software systems, with a focus on systems programming, network
 
 ## Education
 
-- **Génie Électrique — Option Électromécanique des Systèmes Automatisés**
+- **Electrical Engineering — Electromechanical Systems and Automation Specialization**
 
 ## Areas of Interest
 
