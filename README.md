@@ -19,7 +19,6 @@ I build and study software systems, with a focus on systems programming, network
 | --- | --- |
 | [Fennec](https://github.com/Ismail-Benali/fennec) | A statically typed programming language written in C that compiles to readable C code. |
 | [LeakRadar](https://github.com/Ismail-Benali/LeakRadar) | An open-source tool for monitoring credential exposure through breach-intelligence APIs and sending alerts. |
-| [OSINT Mapping Tool](https://github.com/Ismail-Benali/OSINT-Mapping-Tool) | A browser-based workspace for organizing research identifiers and geographic references. |
 
 ## Technologies
 
